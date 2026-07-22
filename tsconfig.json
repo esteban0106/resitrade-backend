@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2021",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "strictBindCallApply": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "paths": {
+      "@ordenes-domain/*": ["apps/servicio-ordenes/src/domain/*"],
+      "@ordenes-application/*": ["apps/servicio-ordenes/src/application/*"],
+      "@ordenes-infrastructure/*": ["apps/servicio-ordenes/src/infrastructure/*"],
+      "@portafolio-domain/*": ["apps/servicio-portafolio/src/domain/*"],
+      "@portafolio-application/*": ["apps/servicio-portafolio/src/application/*"],
+      "@portafolio-infrastructure/*": ["apps/servicio-portafolio/src/infrastructure/*"],
+      "@telemetria-domain/*": ["apps/servicio-telemetria/src/domain/*"],
+      "@telemetria-application/*": ["apps/servicio-telemetria/src/application/*"],
+      "@telemetria-infrastructure/*": ["apps/servicio-telemetria/src/infrastructure/*"]
+    }
+  }
+}
